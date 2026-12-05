@@ -1,6 +1,6 @@
 module github.com/looprig/acp
 
-go 1.26.9
+go 1.26.11
 
 tool (
 	github.com/securego/gosec/v2/cmd/gosec
@@ -9,8 +9,8 @@ tool (
 )
 
 require (
-	github.com/looprig/core v0.13.2
-	github.com/looprig/harness v0.45.2
+	github.com/looprig/core v0.13.4
+	github.com/looprig/harness v0.45.3
 )
 
 require (
@@ -34,9 +34,9 @@ require (
 	github.com/gookit/color v1.6.1 // indirect
 	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/invopop/jsonschema v0.14.0 // indirect
-	github.com/looprig/inference v0.15.2 // indirect
-	github.com/looprig/sessionstore v0.15.1 // indirect
-	github.com/looprig/storage v0.9.1 // indirect
+	github.com/looprig/inference v0.15.3 // indirect
+	github.com/looprig/sessionstore v0.15.3 // indirect
+	github.com/looprig/storage v0.9.3 // indirect
 	github.com/openai/openai-go/v3 v3.50.0 // indirect
 	github.com/pb33f/ordered-map/v2 v2.3.1 // indirect
 	github.com/securego/gosec/v2 v2.28.0 // indirect

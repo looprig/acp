@@ -87,7 +87,7 @@ Consumed by `foreignloops` and `carbon`.
 
 ## Development
 
-Go 1.26.9 baseline.
+Go 1.26.11 baseline.
 
 ```sh
 GOWORK=off go test ./...
